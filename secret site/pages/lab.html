@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab</title>
+
+<style>
+html,body{
+  margin:0;
+  width:100%;
+  height:100%;
+}
+
+body{
+  background:black url("../assets/lab.jpeg") no-repeat center center;
+  background-size:cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:Arial;
+}
+
+#box{
+  background:rgba(0,0,0,0.75);
+  padding:30px;
+  border-radius:12px;
+  width:90%;
+  max-width:400px;
+  color:white;
+}
+
+#hint{
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#111;
+  color:white;
+  font-size:16px;
+}
+
+button{
+  margin-top:15px;
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#222;
+  color:white;
+  font-size:16px;
+}
+
+#content{
+  display:none;
+  margin-top:20px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="box">
+
+<div id="hint">
+  Buraya 2. şifre için ipucu yazacaksın.
+</div>
+
+<input id="p2" type="password" placeholder="Şifre">
+<button onclick="unlock()">Devam</button>
+
+<div id="content">
+  Doğru şifreyi girdin.
+</div>
+
+</div>
+
+<script>
+function unlock(){
+  if(document.getElementById("p2").value==="222"){
+    document.getElementById("content").style.display="block";
+  }else{
+    alert("Yanlış");
+  }
+}
+</script>
+
+</body>
+</html>
